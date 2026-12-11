@@ -23,7 +23,7 @@ USER root
 # The Docker Hardened Alpine base omits the package manager. Bootstrap the
 # pinned Alpine package manager before installing the small adapter tools.
 # renovate: datasource=repology depName=alpine_3_24/apk-tools-static versioning=loose
-ARG APK_TOOLS_VERSION="3.0.9-r0"
+ARG APK_TOOLS_VERSION="3.0.12-r0"
 ARG ALPINE_VERSION="v3.24"
 ARG APK_TOOLS_SHA256_X86_64="0a1a0682375f66a83b7b903f6e4638ccfe312547d50d336b5f2be9fc391281be"
 ARG APK_TOOLS_SHA256_AARCH64="1f4c822fd14e8eb51ba27e17d5a1649aef33c91611c77eddeb318e8f2cb57fb1"
