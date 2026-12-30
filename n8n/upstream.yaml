@@ -1,8 +1,8 @@
 ---
 image: ghcr.io/n8n-io/n8n
-version: 3.3.0
-digest: sha256:e06707c78ef5adb302b47909f8fee5caf8d389a7e5f3f0e03165214f6178565e
-package_version: 3.3.0-3
+version: 3.8.3
+digest: sha256:9edb106b212c32d859ef19db424e0fbc6aeead1867e829e2acf044db4e0b3069
+package_version: 3.8.3-1
 source: https://github.com/n8n-io/n8n
 release_url: https://github.com/n8n-io/n8n/releases/tag
 release_tag_prefix: n8n@
