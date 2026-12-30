@@ -3,8 +3,8 @@ ARG UPSTREAM_VERSION="3.8.3"
 ARG UPSTREAM_DIGEST="sha256:9edb106b212c32d859ef19db424e0fbc6aeead1867e829e2acf044db4e0b3069"
 
 # renovate: datasource=docker depName=ghcr.io/n8n-io/runners versioning=semver
-ARG RUNNERS_VERSION="3.3.0"
-ARG RUNNERS_DIGEST="sha256:7d6bf76088a08962b812a39dcb8c5ef7b038253a21f69fc4a2bfc1b6e9e486b9"
+ARG RUNNERS_VERSION="3.8.3"
+ARG RUNNERS_DIGEST="sha256:3707e7407ca20d693963c6ce65f4a06cdc3ca7f5104eca4a2cf50a6e079d0a6a"
 FROM ghcr.io/n8n-io/runners:${RUNNERS_VERSION}@${RUNNERS_DIGEST} AS task-runners
 
 FROM ghcr.io/n8n-io/n8n:${UPSTREAM_VERSION}@${UPSTREAM_DIGEST}
