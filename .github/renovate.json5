@@ -61,6 +61,13 @@
       "allowedVersions": "/^v?\\d+\\.\\d+\\.\\d+(?:-[0-9A-Za-z]+)?$/"
     },
     {
+      "description": "Keep postgres-backup on Alpine 3.24, 3.25 has no postgresql16-client",
+      "matchManagers": ["custom.regex"],
+      "matchDatasources": ["docker"],
+      "matchFileNames": ["postgres-backup/Dockerfile"],
+      "allowedVersions": "/^3\\.24\\.\\d+$/"
+    },
+    {
       "description": "Automerge validated upstream add-on updates",
       "matchManagers": ["custom.regex"],
       "matchDatasources": ["docker"],
