@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.3.0-3
+
+- Refresh packaging dependency
+
 ## 3.3.0-2
 
 - Refresh packaging dependency
