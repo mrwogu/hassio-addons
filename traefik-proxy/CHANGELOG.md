@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.8.3-1
+
+- Update Traefik Proxy to [v3.8.3](https://github.com/traefik/traefik/releases/tag/v3.8.3).
+
 ## 3.7.19-1
 
 - Update Traefik Proxy to [v3.7.19](https://github.com/traefik/traefik/releases/tag/v3.7.19).
