@@ -25,8 +25,8 @@ USER root
 # renovate: datasource=repology depName=alpine_3_24/apk-tools-static versioning=loose
 ARG APK_TOOLS_VERSION="3.0.15-r0"
 ARG ALPINE_VERSION="v3.24"
-ARG APK_TOOLS_SHA256_X86_64="0a1a0682375f66a83b7b903f6e4638ccfe312547d50d336b5f2be9fc391281be"
-ARG APK_TOOLS_SHA256_AARCH64="1f4c822fd14e8eb51ba27e17d5a1649aef33c91611c77eddeb318e8f2cb57fb1"
+ARG APK_TOOLS_SHA256_X86_64="faa51811a01dac892d233192b8e11c56795f93aa97ddf1f7642e93146e358e99"
+ARG APK_TOOLS_SHA256_AARCH64="e9fa4d53b611dc2d985a5a30beea4c7917eddcc2f415d34ad11e08580fadaa87"
 RUN set -eux; \
     cd /tmp; \
     arch=$(uname -m); \
