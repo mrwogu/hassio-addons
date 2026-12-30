@@ -1,6 +1,6 @@
 # renovate: datasource=docker depName=ghcr.io/n8n-io/n8n versioning=semver
-ARG UPSTREAM_VERSION="3.3.0"
-ARG UPSTREAM_DIGEST="sha256:e06707c78ef5adb302b47909f8fee5caf8d389a7e5f3f0e03165214f6178565e"
+ARG UPSTREAM_VERSION="3.8.3"
+ARG UPSTREAM_DIGEST="sha256:9edb106b212c32d859ef19db424e0fbc6aeead1867e829e2acf044db4e0b3069"
 
 # renovate: datasource=docker depName=ghcr.io/n8n-io/runners versioning=semver
 ARG RUNNERS_VERSION="3.3.0"
