@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.8.3-1
+
+- Refresh n8n workflow automation and task-runner support with [3.8.3](https://github.com/n8n-io/n8n/releases/tag/n8n@3.8.3).
+
 ## 3.3.0-3
 
 - Refresh packaging dependency
