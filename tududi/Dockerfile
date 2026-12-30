@@ -1,6 +1,6 @@
 # renovate: datasource=docker depName=chrisvel/tududi versioning=semver
-ARG UPSTREAM_VERSION="2.1.1"
-ARG UPSTREAM_DIGEST="sha256:6e0341b58eb7a39b6a3dddf5351434d349c8b2e6d2e39522ab0f41bd11906b51"
+ARG UPSTREAM_VERSION="2.2.0"
+ARG UPSTREAM_DIGEST="sha256:7cc68f9ec7c0ce2ed5e99622b6b4d7419288463853aeae9970dbeb8fb7a78f81"
 FROM chrisvel/tududi:${UPSTREAM_VERSION}@${UPSTREAM_DIGEST}
 
 LABEL \

@@ -1,8 +1,8 @@
 ---
 image: chrisvel/tududi
-version: 2.1.1
-digest: sha256:6e0341b58eb7a39b6a3dddf5351434d349c8b2e6d2e39522ab0f41bd11906b51
-package_version: 2.1.1-1
+version: 2.2.0
+digest: sha256:7cc68f9ec7c0ce2ed5e99622b6b4d7419288463853aeae9970dbeb8fb7a78f81
+package_version: 2.2.0-1
 source: https://github.com/chrisvel/tududi
 release_url: https://github.com/chrisvel/tududi/releases/tag
 release_tag_prefix: v
