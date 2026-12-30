@@ -82,7 +82,8 @@
     {
       "description": "Automerge repository tooling",
       "matchManagers": ["github-actions", "pip_requirements"],
-      "automerge": true
+      "automerge": true,
+      "rebaseWhen": "behind-base-branch"
     },
     {
       "description": "Automerge n8n bootstrap updates after checksum synchronization",
