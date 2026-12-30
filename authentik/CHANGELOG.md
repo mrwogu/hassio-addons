@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.11.1-1
+
+- Refresh authentik's identity, SSO, and directory integration with [2026.11.1](https://github.com/goauthentik/authentik/releases/tag/version/2026.11.1).
+
 ## 2026.8.6-1
 
 - Refresh authentik's identity, SSO, and directory integration with [2026.8.6](https://github.com/goauthentik/authentik/releases/tag/version/2026.8.6).
