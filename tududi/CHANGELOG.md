@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.0-1
+
+- Bring the latest task management and life organization updates from Tududi [2.2.0](https://github.com/chrisvel/tududi/releases/tag/v2.2.0).
+
 ## 2.1.1-1
 
 - Bring the latest task management and life organization updates from Tududi [2.1.1](https://github.com/chrisvel/tududi/releases/tag/v2.1.1).
